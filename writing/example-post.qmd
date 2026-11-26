@@ -1,0 +1,15 @@
+---
+title: "Example post: how to add writing to this site"
+date: 2026-11-26
+categories: [meta]
+description: "Delete me. A template showing front matter, text and a code block."
+draft: true   # remove this line to publish
+---
+
+Each post is a `.qmd` file in the `writing/` folder. Quarto adds it to the Writing page automatically.
+
+Code blocks display without running. (Running R would need R steps added back to the publish workflow.)
+
+```r
+plot(1:10, (1:10)^1.5, type = "b", xlab = "Year", ylab = "Number of walls")
+```

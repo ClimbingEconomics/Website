@@ -1,0 +1,46 @@
+---
+title: ""
+page-layout: full
+---
+
+::: {.hero}
+# Rigorous economics for decisions that matter
+
+[Climbing Economics is the consultancy of Ed Bond, an applied economist. I help charities, public bodies and businesses measure what their work achieves, model the effects of policy, and turn messy data into evidence people can act on.]{.lead}
+
+::: {.btn-row}
+[Services](services.qmd){.btn .btn-primary} [Get in touch](contact.qmd){.btn .btn-outline-primary}
+:::
+:::
+
+## What I do
+
+::: {.card-grid}
+::: {}
+### Impact evaluation
+Quasi-experimental designs (matched difference-in-differences, fixed effects, panel methods) to estimate what a programme actually changed.
+:::
+
+::: {}
+### Social value & wellbeing
+Social value measurement using the WELLBY framework, from primary survey data or national datasets, with Green Book–consistent valuation.
+:::
+
+::: {}
+### Policy & economic modelling
+Forecasting and policy modelling, from higher-education fee scenarios to demand and population models for service planning.
+:::
+
+::: {}
+### Surveys & data
+End-to-end survey design and build (Qualtrics, Alchemer), including experiments, custom JavaScript/Lua logic and clean analysis-ready outputs.
+:::
+:::
+
+::: {.band}
+**Previously** at Compass Lexecon and the Institute for Fiscal Studies. I work in Stata and R, and with research teams at universities and international organisations.
+:::
+
+## Climbing Economics on Substack
+
+I also write about the economics of the climbing industry, covering gym pricing, market structure, and why the walls keep getting bigger. [Read and subscribe →](writing.qmd)

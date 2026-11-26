@@ -1,0 +1,42 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@600&display=swap');
+
+$primary:        #2f5d50;   // chalk-bag green
+$link-color:     #2f5d50;
+$body-color:     #22262a;
+$navbar-bg:      #ffffff;
+$navbar-fg:      #22262a;
+$headings-font-family: "Source Serif 4", Georgia, serif;
+$headings-font-weight: 600;
+$font-size-base: 1.05rem;
+$footer-bg:      #f4f2ee;
+
+/*-- scss:rules --*/
+.hero {
+  padding: 3rem 0 2rem;
+  h1 { font-size: 2.6rem; margin-bottom: .5rem; }
+  .lead { font-size: 1.25rem; color: #555; max-width: 40rem; }
+}
+
+.btn-row a { margin: .25rem .5rem .25rem 0; }
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25rem;
+  margin: 1.5rem 0 2.5rem;
+}
+.card-grid > div {
+  border: 1px solid #e3e0da;
+  border-radius: 8px;
+  padding: 1.25rem 1.25rem .5rem;
+  background: #fff;
+  h3 { font-size: 1.15rem; margin-top: 0; }
+}
+
+.band {
+  background: #f4f2ee;
+  border-radius: 8px;
+  padding: 1.5rem 1.75rem;
+  margin: 2rem 0;
+}

@@ -1,0 +1,47 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - CNAME
+
+website:
+  title: "Climbing Economics"
+  site-url: "https://climbingeconomics.com"
+  description: "Economics consulting, impact evaluation and social value measurement — and the economics of the climbing industry."
+  open-graph: true
+  page-navigation: false
+  navbar:
+    background: light
+    left:
+      - href: index.qmd
+        text: Home
+      - href: services.qmd
+        text: Services
+      - href: writing.qmd
+        text: Writing
+      - href: about.qmd
+        text: About
+      - href: contact.qmd
+        text: Contact
+    right:
+      - icon: envelope
+        href: mailto:edward@climbingeconomics.com
+        aria-label: Email
+      - icon: linkedin
+        href: https://www.linkedin.com/in/YOUR-HANDLE   # TODO
+        aria-label: LinkedIn
+      - icon: github
+        href: https://github.com/YOUR-HANDLE            # TODO
+        aria-label: GitHub
+  page-footer:
+    left: "© 2026 Climbing Economics · Ed Bond"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [flatly, styles.scss]
+    mainfont: "Source Sans 3"
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true

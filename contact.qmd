@@ -1,0 +1,16 @@
+---
+title: "Contact"
+---
+
+The quickest way to reach me is by email: **[edward@climbingeconomics.com](mailto:edward@climbingeconomics.com)**
+
+A couple of lines on the question you're trying to answer, your timescale and the data you have is plenty to start with.
+
+<!-- Optional contact form (free via Formspree: https://formspree.io). Replace FORM_ID, then uncomment.
+<form action="https://formspree.io/f/FORM_ID" method="POST">
+  <p><input name="name" placeholder="Name" class="form-control" required></p>
+  <p><input name="email" type="email" placeholder="Email" class="form-control" required></p>
+  <p><textarea name="message" rows="5" placeholder="Message" class="form-control" required></textarea></p>
+  <button type="submit" class="btn btn-primary">Send</button>
+</form>
+-->

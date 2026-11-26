@@ -1,0 +1,22 @@
+---
+title: "About"
+about:
+  template: jolla
+  # image: images/profile.jpg   # TODO: add a square photo, then uncomment
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:edward@climbingeconomics.com
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/YOUR-HANDLE
+    - icon: pencil
+      text: Substack
+      href: https://YOUR-SUBSTACK.substack.com
+---
+
+I'm Ed Bond, a freelance economist with an MSc, working across economics consulting, social and policy research, and impact evaluation.
+
+Before setting up Climbing Economics I worked at **Compass Lexecon** and the **Institute for Fiscal Studies**. I now work with charities, public bodies and research teams on evaluations, social value studies and policy modelling.
+
+Away from the desk I climb and instruct, which is where the name comes from.
