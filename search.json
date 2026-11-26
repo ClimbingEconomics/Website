@@ -1,0 +1,86 @@
+[
+  {
+    "objectID": "writing.html",
+    "href": "writing.html",
+    "title": "Writing",
+    "section": "",
+    "text": "My main writing lives on Substack: Climbing Economics , which covers the economics of the climbing industry.\n\nLonger pieces, notes and anything with code live below.\n\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "services.html",
+    "href": "services.html",
+    "title": "Services",
+    "section": "",
+    "text": "Projects range from a few days’ analytical support to leading a full evaluation and technical report. Every project gets transparent methods, reproducible code, and findings written for the people who have to use them."
+  },
+  {
+    "objectID": "services.html#impact-evaluation",
+    "href": "services.html#impact-evaluation",
+    "title": "Services",
+    "section": "Impact evaluation",
+    "text": "Impact evaluation\n\nEvaluation design and theory of change\nMatched difference-in-differences, fixed effects and panel-data methods\nTechnical reports with clear, non-technical summaries"
+  },
+  {
+    "objectID": "services.html#social-value-and-wellbeing-analysis",
+    "href": "services.html#social-value-and-wellbeing-analysis",
+    "title": "Services",
+    "section": "Social value and wellbeing analysis",
+    "text": "Social value and wellbeing analysis\n\nWELLBY-based social value estimates from primary or secondary data\nAnalysis of national surveys (e.g. Active Lives) by population group\nValuation consistent with HM Treasury Green Book wellbeing guidance"
+  },
+  {
+    "objectID": "services.html#economic-and-policy-modelling",
+    "href": "services.html#economic-and-policy-modelling",
+    "title": "Services",
+    "section": "Economic and policy modelling",
+    "text": "Economic and policy modelling\n\nPolicy scenario modelling (e.g. tuition and foundation-year fee changes)\nDemand, attendance and population forecasting models\nCompetition economics analysis"
+  },
+  {
+    "objectID": "services.html#survey-design-and-build",
+    "href": "services.html#survey-design-and-build",
+    "title": "Services",
+    "section": "Survey design and build",
+    "text": "Survey design and build\n\nQuestionnaire design, survey experiments and pre-registration support\nBuilds in Qualtrics and Alchemer, including custom JavaScript and Lua\nMulti-language deployment and data cleaning"
+  },
+  {
+    "objectID": "services.html#training",
+    "href": "services.html#training",
+    "title": "Services",
+    "section": "Training",
+    "text": "Training\n\nApplied econometrics and competition economics teaching\n\nDiscuss a project →"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "The quickest way to reach me is by email: edward@climbingeconomics.com\nA couple of lines on the question you’re trying to answer, your timescale and the data you have is plenty to start with."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "I’m Ed Bond, a freelance economist with an MSc, working across economics consulting, social and policy research, and impact evaluation.\nBefore setting up Climbing Economics I worked at Compass Lexecon and the Institute for Fiscal Studies. I now work with charities, public bodies and research teams on evaluations, social value studies and policy modelling.\nAway from the desk I climb and instruct, which is where the name comes from."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Rigorous economics for decisions that matter",
+    "section": "",
+    "text": "Climbing Economics is the consultancy of Ed Bond, an applied economist. I help charities, public bodies and businesses measure what their work achieves, model the effects of policy, and turn messy data into evidence people can act on.\n\nServices Get in touch"
+  },
+  {
+    "objectID": "index.html#what-i-do",
+    "href": "index.html#what-i-do",
+    "title": "Rigorous economics for decisions that matter",
+    "section": "What I do",
+    "text": "What I do\n\n\nImpact evaluation\nQuasi-experimental designs (matched difference-in-differences, fixed effects, panel methods) to estimate what a programme actually changed.\n\n\nSocial value & wellbeing\nSocial value measurement using the WELLBY framework, from primary survey data or national datasets, with Green Book–consistent valuation.\n\n\nPolicy & economic modelling\nForecasting and policy modelling, from higher-education fee scenarios to demand and population models for service planning.\n\n\nSurveys & data\nEnd-to-end survey design and build (Qualtrics, Alchemer), including experiments, custom JavaScript/Lua logic and clean analysis-ready outputs.\n\n\n\nPreviously at Compass Lexecon and the Institute for Fiscal Studies. I work in Stata and R, and with research teams at universities and international organisations."
+  },
+  {
+    "objectID": "index.html#climbing-economics-on-substack",
+    "href": "index.html#climbing-economics-on-substack",
+    "title": "Rigorous economics for decisions that matter",
+    "section": "Climbing Economics on Substack",
+    "text": "Climbing Economics on Substack\nI also write about the economics of the climbing industry, covering gym pricing, market structure, and why the walls keep getting bigger. Read and subscribe →"
+  }
+]
