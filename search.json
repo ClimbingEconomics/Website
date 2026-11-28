@@ -1,86 +1,30 @@
 [
   {
-    "objectID": "writing.html",
-    "href": "writing.html",
-    "title": "Writing",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Economics for decisions that matter",
     "section": "",
-    "text": "My main writing lives on Substack: Climbing Economics , which covers the economics of the climbing industry.\n\nLonger pieces, notes and anything with code live below.\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "Research · Impact evaluation · Social value\n    Economics for decisions that matter\n    Ed Bond. With 8+ years of experience in anti-trust, research and\n      social value, I help organisations turn their data into insights and evidence.\n    \n      Portfolio & CV\n      Substack\n      Get in touch\n    \n  \n\n\n\n\n  \n    \n      Current\n      Economist\n      Climbing Economics\n    \n    \n  \n  \n    \n      Current\n      Climbing Instructor\n      CWDI\n    \n  \n  \n    \n      Experience\n      Institute for Fiscal Studies / Compass Lexecon\n    \n  \n\n\n\n  I also write about the economics of the climbing industry, covering gym pricing, market structure,\n  and why we should all be climbing. Read on Substack →\n\n\n\n  \n  When I'm not analysing data, you can normally find me in the climbing gym."
   },
   {
-    "objectID": "services.html",
-    "href": "services.html",
-    "title": "Services",
+    "objectID": "portfolio.html",
+    "href": "portfolio.html",
+    "title": "Climbing Economics",
     "section": "",
-    "text": "Projects range from a few days’ analytical support to leading a full evaluation and technical report. Every project gets transparent methods, reproducible code, and findings written for the people who have to use them."
-  },
-  {
-    "objectID": "services.html#impact-evaluation",
-    "href": "services.html#impact-evaluation",
-    "title": "Services",
-    "section": "Impact evaluation",
-    "text": "Impact evaluation\n\nEvaluation design and theory of change\nMatched difference-in-differences, fixed effects and panel-data methods\nTechnical reports with clear, non-technical summaries"
-  },
-  {
-    "objectID": "services.html#social-value-and-wellbeing-analysis",
-    "href": "services.html#social-value-and-wellbeing-analysis",
-    "title": "Services",
-    "section": "Social value and wellbeing analysis",
-    "text": "Social value and wellbeing analysis\n\nWELLBY-based social value estimates from primary or secondary data\nAnalysis of national surveys (e.g. Active Lives) by population group\nValuation consistent with HM Treasury Green Book wellbeing guidance"
-  },
-  {
-    "objectID": "services.html#economic-and-policy-modelling",
-    "href": "services.html#economic-and-policy-modelling",
-    "title": "Services",
-    "section": "Economic and policy modelling",
-    "text": "Economic and policy modelling\n\nPolicy scenario modelling (e.g. tuition and foundation-year fee changes)\nDemand, attendance and population forecasting models\nCompetition economics analysis"
-  },
-  {
-    "objectID": "services.html#survey-design-and-build",
-    "href": "services.html#survey-design-and-build",
-    "title": "Services",
-    "section": "Survey design and build",
-    "text": "Survey design and build\n\nQuestionnaire design, survey experiments and pre-registration support\nBuilds in Qualtrics and Alchemer, including custom JavaScript and Lua\nMulti-language deployment and data cleaning"
-  },
-  {
-    "objectID": "services.html#training",
-    "href": "services.html#training",
-    "title": "Services",
-    "section": "Training",
-    "text": "Training\n\nApplied econometrics and competition economics teaching\n\nDiscuss a project →"
+    "text": "Portfolio & CV\n  I'm an applied economist working across economic consulting, social and policy research and\n    impact evaluation, with experience in competition economics, international development and\n    the charity sector.\n\n\n\n\n  \n    Professional Experience\n    \n\n      \n        Current\n        Freelance Economist / Data Analyst\n        Climbing Economics\n        \n          Advising clients across sectors on extracting insights from their data, communicating impact and making data-driven decisions.\n          Cleaning and merging client data with public data sources using Python, Stata and Excel.\n          Developing analytical reports with industry experts to drive the professionalisation of the adventure sports industry.\n          Designing and deploying Power BI dashboards so clients can explore their own data.\n        \n      \n\n      \n        Current\n        Climbing Instructor (CWDI)\n        \n          Leading training sessions for children, young people and adults, covering technique and the safe use of equipment in top-roping and bouldering.\n        \n      \n\n      \n        12/2024 – Present\n        Research Assistant to the Director of Research\n        Institute for Fiscal Studies (IFS) – TaxDev\n        \n          Designing and executing empirical studies on social assistance programmes in developing countries.\n          Involved in every stage of the research process, from theory and hypotheses to data collection, descriptive analysis and causal inference.\n          Built an AI interviewer in Python (ChatGPT API) for a cross-country survey, letting respondents hold real-time conversations.\n          Built a web scraper in Python to collect data on social assistance contributions among self-employed workers in Brazil.\n          Delivered workshops on Power BI and on customised uses of large language models.\n        \n      \n\n      \n        2018 – 2024\n        Economist\n        Compass Lexecon, Madrid / London\n        \n          Supervised teams of analysts applying econometric techniques to competition cases, including mergers and cartels.\n          Delivered analyses to tight court deadlines and liaised with high-profile clients.\n          Led the drafting of economic reports presented in legal trials.\n          Ran data workshops for junior staff in Python, Stata and Tableau.\n        \n      \n\n    \n  \n\n  \n    Education\n    \n\n      \n        2021 – 2022\n        MSc Economics, Distinction\n        University College London (UCL)\n        \n          Thesis (Distinction): Brazil's Internal Brain Drain (Or, Brain Gain?). Supervisor: Dr Gabriel Ulyssea.\n          Built a shift-share (Bartik) instrument to estimate the causal effect of internal migration on educational outcomes in migrants' origin regions.\n          Combined Brazilian census data with public datasets in Stata.\n        \n      \n\n      \n        2018\n        BSc Economics, First Class Honours\n        London School of Economics (LSE)\n      \n\n    \n  \n\n  \n    Technical Skills\n    \n      \n        Stata\n        R\n        Python\n        Power BI\n        LaTeX\n        Flourish\n        QGIS\n        Qualtrics\n        Alchemer\n        LLM APIs\n      \n    \n  \n\n  \n    Languages\n    \n      \n        English, native\n        Spanish, full professional\n        Italian, beginner\n      \n    \n  \n\n\n\n\nShow allPortfolioResearch\n\n  \n    \n    \n      \n        Access Sport\n        \n      \n      Impact evaluation\n      Impact and evaluation dashboard.\n      Key pointsCleaned and centralised nationwide datasetsBuilt a single Power BI dashboardNow used to report impact and progress to decision-makers\n    \n  \n  \n    \n    \n      \n        State of Life\n        \n      \n      Impact evaluation\n      Wellbeing evaluation of a UK-wide youth club.\n    \n  \n  \n    \n    \n      \n        Urban Uprising\n        \n      \n      Impact evaluation\n      Annual impact report data analytics.\n      Key pointsAnalysed programme survey dataBuilt visualisations for the annual reportShowed the charity's contribution to childhood development\n    \n  \n  \n    \n    \n      \n        Diocese of Portsmouth\n        \n      \n      Population forecasting\n      Population forecast model.\n    \n  \n  \n    \n    \n      \n        Vichag Economics\n        \n      \n      Education services\n      Development of educational materials.\n    \n  \n  \n    \n    \n      \n        Public Views on Social Assistance\n        \n      \n      Work in progress\n      Examining public attitudes toward welfare programmes and the factors that shape support for social assistance.\n      With François Gerard (UCL), Ben Waltmann (IFS) & Christopher Hoy (World Bank)\n      Pre-analysis plan accepted by Journal of Development Economics →\n    \n  \n  \n    \n    \n      \n        Journal of Outdoor Recreation, Education, and Leadership\n        \n      \n      Journal reviewer\n      Reviewer on the economic impact of outdoor activities."
   },
   {
     "objectID": "contact.html",
     "href": "contact.html",
-    "title": "Contact",
+    "title": "Climbing Economics",
     "section": "",
-    "text": "The quickest way to reach me is by email: edward@climbingeconomics.com\nA couple of lines on the question you’re trying to answer, your timescale and the data you have is plenty to start with."
+    "text": "Contact\n  Email me at edward@climbingeconomics.com, or use the form below.\n\n\n\n  Work with me\n\n  \n    Consultancy\n    Research & training\n  \n\n  \n\n  \n    \n    \n      \n      \n    \n    \n\n    \n      \n        \n        \n      \n    \n\n    \n    \n\n    \n      + Add organisation details\n      Send"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "substack.html",
+    "href": "substack.html",
+    "title": "Climbing Economics",
     "section": "",
-    "text": "I’m Ed Bond, a freelance economist with an MSc, working across economics consulting, social and policy research, and impact evaluation.\nBefore setting up Climbing Economics I worked at Compass Lexecon and the Institute for Fiscal Studies. I now work with charities, public bodies and research teams on evaluations, social value studies and policy modelling.\nAway from the desk I climb and instruct, which is where the name comes from."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Rigorous economics for decisions that matter",
-    "section": "",
-    "text": "Climbing Economics is the consultancy of Ed Bond, an applied economist. I help charities, public bodies and businesses measure what their work achieves, model the effects of policy, and turn messy data into evidence people can act on.\n\nServices Get in touch"
-  },
-  {
-    "objectID": "index.html#what-i-do",
-    "href": "index.html#what-i-do",
-    "title": "Rigorous economics for decisions that matter",
-    "section": "What I do",
-    "text": "What I do\n\n\nImpact evaluation\nQuasi-experimental designs (matched difference-in-differences, fixed effects, panel methods) to estimate what a programme actually changed.\n\n\nSocial value & wellbeing\nSocial value measurement using the WELLBY framework, from primary survey data or national datasets, with Green Book–consistent valuation.\n\n\nPolicy & economic modelling\nForecasting and policy modelling, from higher-education fee scenarios to demand and population models for service planning.\n\n\nSurveys & data\nEnd-to-end survey design and build (Qualtrics, Alchemer), including experiments, custom JavaScript/Lua logic and clean analysis-ready outputs.\n\n\n\nPreviously at Compass Lexecon and the Institute for Fiscal Studies. I work in Stata and R, and with research teams at universities and international organisations."
-  },
-  {
-    "objectID": "index.html#climbing-economics-on-substack",
-    "href": "index.html#climbing-economics-on-substack",
-    "title": "Rigorous economics for decisions that matter",
-    "section": "Climbing Economics on Substack",
-    "text": "Climbing Economics on Substack\nI also write about the economics of the climbing industry, covering gym pricing, market structure, and why the walls keep getting bigger. Read and subscribe →"
+    "text": "Substack\n  I write about the economics of the climbing industry: gym pricing, market structure,\n    and why the walls keep getting bigger.\n\n\nSubscribe on Substack\n\n\n\n\n\n\n\n\n\n\n9 Nov 2026\n\n\nLondon’s reciprocal entry: essential economics or a nice-to-have?\n\n\nDiscussing the costs and benefits of free reciprocal entry.\n\n\n\nREAD MORE →\n\n\n\n\n\n\n\n\n28 Feb 2026\n\n\nDoes climbing make you happy?\n\n\nA bootcamp in causal inference.\n\n\n\nREAD MORE →\n\n\n\n\n\n\n\n\n25 Sep 2025\n\n\nIndustry Beta: Six takeaways from the 2025 ABC Conference\n\n\nPrivate equity, plateaus, and profit.\n\n\n\nREAD MORE →\n\n\n\n\n\n\n\n\n1 Sep 2025\n\n\nRopes, routes and social returns\n\n\nDoes climbing have a case for public investment?\n\n\n\nREAD MORE →\n\n\n\n\n\n\n\n\n21 Apr 2025\n\n\nFrom Hangboards to Hedge Funds\n\n\nHow the London climbing scene has exploded over the past decade.\n\n\n\nREAD MORE →\n\n\n\n\n\n\n\n\n3 Mar 2025\n\n\nAn Urban Uprising\n\n\nCan climbing change lives?\n\n\n\nREAD MORE →\n\n\n\n\n\n\n\n\n6 Jan 2025\n\n\nA Look at the Popularity of Various Climbing Disciplines\n\n\nA Happy New Year from Climbing Economics!\n\n\n\nREAD MORE →\n\n\n\n\n\n\n\n\n25 Nov 2024\n\n\n2024 Mental Health Climbing Survey\n\n\nMeri Lahti Wellness and Climbing Economics.\n\n\n\nREAD MORE →\n\n\n\n\n\n\n\n\n11 Nov 2024\n\n\nThe Covid Comeback: Which Sports Have Recovered Their Momentum?\n\n\nAnd how does the growth of climbing stack up against other sports in England?\n\n\n\nREAD MORE →\n\n\n\n\n\n\n\n\n25 Oct 2024\n\n\nPast the Crux? Exploring the Growth of Climbing in England\n\n\nUsing (some) econometrics to understand the growth in climbing in England.\n\n\n\nREAD MORE →\n\n\n\n\n\n\n\n\n8 Oct 2024\n\n\nPart 1: (Artificially) Intelligent Route Setting\n\n\nHow artificial intelligence and other technologies are playing a role in the development of climbing gyms.\n\n\n\nREAD MORE →\n\n\n\n\n\n\n\n\n27 Sep 2024\n\n\nVisualizing participation at the ABC Conference\n\n\nThe industry players shaping the indoor climbing scene.\n\n\n\nREAD MORE →\n\n\n\n\n\n\n\n\n17 Sep 2024\n\n\nAutobelay Parks: Cultivating the Next Generation of Climbers\n\n\nHow a Kiwi company has propelled Fun-Climbing to the foreground.\n\n\n\nREAD MORE →\n\n\n\n\n\n\n\n\n9 Sep 2024\n\n\nPremium Facilities, Premium Prices?\n\n\nThe segmentation of the indoor climbing market.\n\n\n\nREAD MORE →\n\n\n\n\n\n\n\n\n2 Sep 2024\n\n\nScaling the Market: Which Route Will the Indoor Climbing Industry Take?\n\n\nIndoor climbing is on the rise.\n\n\n\nREAD MORE →\n\n\n\nNo matching items"
   }
 ]

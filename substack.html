@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Climbing Economics on Substack, and occasional posts here.">
+<meta name="description" content="Writing on the economics of the climbing industry.">
 
-<title>Writing – Climbing Economics</title>
+<title>Substack – Climbing Economics</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -37,6 +37,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./images/logo-web.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-listing/list.min.js"></script>
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
@@ -46,10 +47,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-18038207a4bfd50187eff2b2f0526436.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-e5329c4c3ec6f8104c3e2762417b7895.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-f417f217005c56aec7a2afb7bc4921d5.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -80,20 +81,20 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    const listingTargetEl = window.document.querySelector('#listing-substack-posts .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-title','listing-date','listing-description','listing-image',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
       
-      searchColumns: ["listing-categories"],
+      searchColumns: ["listing-title","listing-date","listing-description","listing-image"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+    window['quarto-listings']['listing-substack-posts'] = new List('listing-substack-posts', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -132,9 +133,11 @@ window.Quarto = {
 };
 </script>
 
-<link rel="alternate" type="application/rss+xml" title="Climbing Economics" href="writing.xml" data-external="1"><meta property="og:title" content="Writing – Climbing Economics">
-<meta property="og:description" content="Climbing Economics on Substack, and occasional posts here.">
+<meta property="og:title" content="Substack">
+<meta property="og:description" content="Writing on the economics of the climbing industry.">
+<meta property="og:image" content="https://climbingeconomics.com/images/logo-web-white.svg">
 <meta property="og:site_name" content="Climbing Economics">
+<meta property="og:image:alt" content="">
 </head>
 
 <body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
@@ -144,6 +147,10 @@ window.Quarto = {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./images/logo-web-white.svg" alt="Climbing Economics logo" class="navbar-logo light-content">
+    <img src="./images/logo-web-white.svg" alt="Climbing Economics logo" class="navbar-logo dark-content">
+    </a>
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Climbing Economics</span>
     </a>
@@ -158,16 +165,12 @@ window.Quarto = {
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./services.html"> 
-<span class="menu-text">Services</span></a>
+    <a class="nav-link active" href="./substack.html" aria-current="page"> 
+<span class="menu-text">Substack</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link active" href="./writing.html" aria-current="page"> 
-<span class="menu-text">Writing</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./about.html"> 
-<span class="menu-text">About</span></a>
+    <a class="nav-link" href="./portfolio.html"> 
+<span class="menu-text">Portfolio</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./contact.html"> 
@@ -181,12 +184,7 @@ window.Quarto = {
 <span class="menu-text"></span></a>
   </li>  
   <li class="nav-item compact">
-    <a class="nav-link" href="https://www.linkedin.com/in/YOUR-HANDLE"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/YOUR-HANDLE"> <i class="bi bi-github" role="img" aria-label="GitHub">
+    <a class="nav-link" href="https://www.linkedin.com/in/edward-bond-a58a1078/"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
@@ -199,53 +197,320 @@ window.Quarto = {
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(0)</span></div></div></div>
+    
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
+<main class="content column-page" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
 
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">Writing</h1>
+
+
+
+<div class="page-heading">
+  <div class="ph-title" role="heading" aria-level="1">Substack</div>
+  <p>I write about the economics of the climbing industry: gym pricing, market structure,
+    and why the walls keep getting bigger.</p>
 </div>
-
-<div>
-  <div class="description">
-    Climbing Economics on Substack, and occasional posts here.
-  </div>
+<div class="substack-cta">
+<p><a href="https://edwardbond.substack.com/subscribe" class="btn-substack">Subscribe on Substack</a></p>
 </div>
+<!-- To add a post: add an entry to substack-posts.yml (title, path = post URL, date, image, description). -->
+<div id="listing-substack-posts" class="quarto-listing quarto-listing-container-custom">
+<div class="substack-grid list">
+<div class="substack-card" data-index="0" data-listing-date-sort="1794182400000">
+<div class="sc-img">
+<img class="sc-ph" src="images/logo-web-white.svg" alt="">
+</div>
+<div class="sc-body">
+<div class="sc-date">
+<i class="bi bi-calendar3"></i>9 Nov 2026
+</div>
+<div class="sc-title">
+<a class="sc-link" href="https://edwardbond.substack.com/p/londons-reciprocal-entry-essential" target="_blank" rel="noopener">London’s reciprocal entry: essential economics or a nice-to-have?</a>
+</div>
+<div class="sc-desc">
+Discussing the costs and benefits of free reciprocal entry.
+</div>
+</div>
+<div class="sc-foot">
+READ MORE →
+</div>
+</div>
+<div class="substack-card" data-index="1" data-listing-date-sort="1772236800000">
+<div class="sc-img" style="background-image:url('https://substack-post-media.s3.amazonaws.com/public/images/f3792b7f-55c6-4633-9162-a4a43878009b_666x662.png')">
 
+</div>
+<div class="sc-body">
+<div class="sc-date">
+<i class="bi bi-calendar3"></i>28 Feb 2026
+</div>
+<div class="sc-title">
+<a class="sc-link" href="https://edwardbond.substack.com/p/does-climbing-make-you-happy" target="_blank" rel="noopener">Does climbing make you happy?</a>
+</div>
+<div class="sc-desc">
+A bootcamp in causal inference.
+</div>
+</div>
+<div class="sc-foot">
+READ MORE →
+</div>
+</div>
+<div class="substack-card" data-index="2" data-listing-date-sort="1758758400000">
+<div class="sc-img" style="background-image:url('https://substack-post-media.s3.amazonaws.com/public/images/8be24cda-fbdf-4272-90f1-18a974941de8_1080x964.png')">
 
-<div class="quarto-title-meta">
+</div>
+<div class="sc-body">
+<div class="sc-date">
+<i class="bi bi-calendar3"></i>25 Sep 2025
+</div>
+<div class="sc-title">
+<a class="sc-link" href="https://edwardbond.substack.com/p/industry-beta-six-takeaways-from" target="_blank" rel="noopener">Industry Beta: Six takeaways from the 2025 ABC Conference</a>
+</div>
+<div class="sc-desc">
+Private equity, plateaus, and profit.
+</div>
+</div>
+<div class="sc-foot">
+READ MORE →
+</div>
+</div>
+<div class="substack-card" data-index="3" data-listing-date-sort="1756684800000">
+<div class="sc-img" style="background-image:url('https://substack-post-media.s3.amazonaws.com/public/images/8693154b-f95a-42cb-bb80-5ae6af960a8d_1080x1080.png')">
 
-    
-  
-    
-  </div>
-  
+</div>
+<div class="sc-body">
+<div class="sc-date">
+<i class="bi bi-calendar3"></i>1 Sep 2025
+</div>
+<div class="sc-title">
+<a class="sc-link" href="https://edwardbond.substack.com/p/ropes-routes-and-social-returns" target="_blank" rel="noopener">Ropes, routes and social returns</a>
+</div>
+<div class="sc-desc">
+Does climbing have a case for public investment?
+</div>
+</div>
+<div class="sc-foot">
+READ MORE →
+</div>
+</div>
+<div class="substack-card" data-index="4" data-listing-date-sort="1745193600000">
+<div class="sc-img" style="background-image:url('https://substack-post-media.s3.amazonaws.com/public/images/62882b7a-e27d-49db-82a7-932bb5777255_1080x1080.png')">
 
+</div>
+<div class="sc-body">
+<div class="sc-date">
+<i class="bi bi-calendar3"></i>21 Apr 2025
+</div>
+<div class="sc-title">
+<a class="sc-link" href="https://edwardbond.substack.com/p/from-hangboards-to-hedge-funds" target="_blank" rel="noopener">From Hangboards to Hedge Funds</a>
+</div>
+<div class="sc-desc">
+How the London climbing scene has exploded over the past decade.
+</div>
+</div>
+<div class="sc-foot">
+READ MORE →
+</div>
+</div>
+<div class="substack-card" data-index="5" data-listing-date-sort="1740960000000">
+<div class="sc-img" style="background-image:url('https://substack-post-media.s3.amazonaws.com/public/images/502272b8-0da7-40fe-8b89-38d4d751912c_1080x1080.png')">
 
-</header>
+</div>
+<div class="sc-body">
+<div class="sc-date">
+<i class="bi bi-calendar3"></i>3 Mar 2025
+</div>
+<div class="sc-title">
+<a class="sc-link" href="https://edwardbond.substack.com/p/an-urban-uprising" target="_blank" rel="noopener">An Urban Uprising</a>
+</div>
+<div class="sc-desc">
+Can climbing change lives?
+</div>
+</div>
+<div class="sc-foot">
+READ MORE →
+</div>
+</div>
+<div class="substack-card" data-index="6" data-listing-date-sort="1736121600000">
+<div class="sc-img" style="background-image:url('https://substack-post-media.s3.amazonaws.com/public/images/80a2c801-f605-430b-9ab6-46c33088cc08_1080x1080.png')">
 
+</div>
+<div class="sc-body">
+<div class="sc-date">
+<i class="bi bi-calendar3"></i>6 Jan 2025
+</div>
+<div class="sc-title">
+<a class="sc-link" href="https://edwardbond.substack.com/p/a-look-at-the-popularity-of-various" target="_blank" rel="noopener">A Look at the Popularity of Various Climbing Disciplines</a>
+</div>
+<div class="sc-desc">
+A Happy New Year from Climbing Economics!
+</div>
+</div>
+<div class="sc-foot">
+READ MORE →
+</div>
+</div>
+<div class="substack-card" data-index="7" data-listing-date-sort="1732492800000">
+<div class="sc-img" style="background-image:url('https://substack-post-media.s3.amazonaws.com/public/images/9b5f4db9-38ff-4dd7-9da0-e4d1b7ce7344_2000x1414.png')">
 
-<p>My main writing lives on Substack: <strong><a href="https://YOUR-SUBSTACK.substack.com">Climbing Economics</a></strong> <!-- TODO: real URL -->, which covers the economics of the climbing industry.</p>
-<!-- Optional Substack signup box: replace the URL, then uncomment
-<iframe src="https://YOUR-SUBSTACK.substack.com/embed" width="100%" height="150" style="border:1px solid #EEE; background:white;" frameborder="0" scrolling="no"></iframe>
--->
-<p>Longer pieces, notes and anything with code live below.</p>
+</div>
+<div class="sc-body">
+<div class="sc-date">
+<i class="bi bi-calendar3"></i>25 Nov 2024
+</div>
+<div class="sc-title">
+<a class="sc-link" href="https://edwardbond.substack.com/p/2024-mental-health-climbing-survey" target="_blank" rel="noopener">2024 Mental Health Climbing Survey</a>
+</div>
+<div class="sc-desc">
+Meri Lahti Wellness and Climbing Economics.
+</div>
+</div>
+<div class="sc-foot">
+READ MORE →
+</div>
+</div>
+<div class="substack-card" data-index="8" data-listing-date-sort="1731283200000">
+<div class="sc-img" style="background-image:url('https://substack-post-media.s3.amazonaws.com/public/images/827f39f7-0654-42cf-b2b3-806c1ac041a7_1080x1080.png')">
 
+</div>
+<div class="sc-body">
+<div class="sc-date">
+<i class="bi bi-calendar3"></i>11 Nov 2024
+</div>
+<div class="sc-title">
+<a class="sc-link" href="https://edwardbond.substack.com/p/the-covid-comeback-which-sports-have" target="_blank" rel="noopener">The Covid Comeback: Which Sports Have Recovered Their Momentum?</a>
+</div>
+<div class="sc-desc">
+And how does the growth of climbing stack up against other sports in England?
+</div>
+</div>
+<div class="sc-foot">
+READ MORE →
+</div>
+</div>
+<div class="substack-card" data-index="9" data-listing-date-sort="1729814400000">
+<div class="sc-img" style="background-image:url('https://substack-post-media.s3.amazonaws.com/public/images/7856d9d6-6970-4b16-b3b2-de6f4a78f794_1080x1080.png')">
 
+</div>
+<div class="sc-body">
+<div class="sc-date">
+<i class="bi bi-calendar3"></i>25 Oct 2024
+</div>
+<div class="sc-title">
+<a class="sc-link" href="https://edwardbond.substack.com/p/past-the-crux-exploring-the-growth" target="_blank" rel="noopener">Past the Crux? Exploring the Growth of Climbing in England</a>
+</div>
+<div class="sc-desc">
+Using (some) econometrics to understand the growth in climbing in England.
+</div>
+</div>
+<div class="sc-foot">
+READ MORE →
+</div>
+</div>
+<div class="substack-card" data-index="10" data-listing-date-sort="1728345600000">
+<div class="sc-img" style="background-image:url('https://substack-post-media.s3.amazonaws.com/public/images/1abd6a8b-a85a-4061-82fa-fdd4fb2e3583_1024x1024.webp')">
 
+</div>
+<div class="sc-body">
+<div class="sc-date">
+<i class="bi bi-calendar3"></i>8 Oct 2024
+</div>
+<div class="sc-title">
+<a class="sc-link" href="https://edwardbond.substack.com/p/part-1-artificially-intelligent-route" target="_blank" rel="noopener">Part 1: (Artificially) Intelligent Route Setting</a>
+</div>
+<div class="sc-desc">
+How artificial intelligence and other technologies are playing a role in the development of climbing gyms.
+</div>
+</div>
+<div class="sc-foot">
+READ MORE →
+</div>
+</div>
+<div class="substack-card" data-index="11" data-listing-date-sort="1727395200000">
+<div class="sc-img" style="background-image:url('https://substack-post-media.s3.amazonaws.com/public/images/1a78858b-05c3-4ff3-b010-c84a32bad067_1080x1080.png')">
 
-<div class="quarto-listing quarto-listing-container-default" id="listing-listing">
-<div class="list quarto-listing-default">
+</div>
+<div class="sc-body">
+<div class="sc-date">
+<i class="bi bi-calendar3"></i>27 Sep 2024
+</div>
+<div class="sc-title">
+<a class="sc-link" href="https://edwardbond.substack.com/p/abc-conference-visualizing-the-relative" target="_blank" rel="noopener">Visualizing participation at the ABC Conference</a>
+</div>
+<div class="sc-desc">
+The industry players shaping the indoor climbing scene.
+</div>
+</div>
+<div class="sc-foot">
+READ MORE →
+</div>
+</div>
+<div class="substack-card" data-index="12" data-listing-date-sort="1726531200000">
+<div class="sc-img" style="background-image:url('https://substack-post-media.s3.amazonaws.com/public/images/e853f9cd-c4e5-47ac-ae65-173d287cdf49_848x844.png')">
 
+</div>
+<div class="sc-body">
+<div class="sc-date">
+<i class="bi bi-calendar3"></i>17 Sep 2024
+</div>
+<div class="sc-title">
+<a class="sc-link" href="https://edwardbond.substack.com/p/autobelay-parks-cultivating-the-next" target="_blank" rel="noopener">Autobelay Parks: Cultivating the Next Generation of Climbers</a>
+</div>
+<div class="sc-desc">
+How a Kiwi company has propelled Fun-Climbing to the foreground.
+</div>
+</div>
+<div class="sc-foot">
+READ MORE →
+</div>
+</div>
+<div class="substack-card" data-index="13" data-listing-date-sort="1725840000000">
+<div class="sc-img" style="background-image:url('https://substack-post-media.s3.amazonaws.com/public/images/46d4af88-8026-4088-83c8-105a9924e640_1080x1080.png')">
+
+</div>
+<div class="sc-body">
+<div class="sc-date">
+<i class="bi bi-calendar3"></i>9 Sep 2024
+</div>
+<div class="sc-title">
+<a class="sc-link" href="https://edwardbond.substack.com/p/premium-facilities-premium-prices" target="_blank" rel="noopener">Premium Facilities, Premium Prices?</a>
+</div>
+<div class="sc-desc">
+The segmentation of the indoor climbing market.
+</div>
+</div>
+<div class="sc-foot">
+READ MORE →
+</div>
+</div>
+<div class="substack-card" data-index="14" data-listing-date-sort="1725235200000">
+<div class="sc-img" style="background-image:url('https://substack-post-media.s3.amazonaws.com/public/images/fc0e1928-98dd-415d-8ffb-45465f58657f_1080x1080.png')">
+
+</div>
+<div class="sc-body">
+<div class="sc-date">
+<i class="bi bi-calendar3"></i>2 Sep 2024
+</div>
+<div class="sc-title">
+<a class="sc-link" href="https://edwardbond.substack.com/p/scaling-the-market-which-route-will" target="_blank" rel="noopener">Scaling the Market: Which Route Will the Indoor Climbing Industry Take?</a>
+</div>
+<div class="sc-desc">
+Indoor climbing is on the rise.
+</div>
+</div>
+<div class="sc-foot">
+READ MORE →
+</div>
+</div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
-</div></main> <!-- /main -->
+</div>
+
+
+
+
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
