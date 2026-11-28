@@ -1,0 +1,30 @@
+---
+pagetitle: "Substack"
+description: "Writing on the economics of the climbing industry."
+page-layout: full
+listing:
+  id: substack-posts
+  contents: substack-posts.yml
+  sort: "date desc"
+  template: substack-cards.ejs
+  date-format: "D MMM YYYY"
+  sort-ui: false
+  filter-ui: false
+---
+
+```{=html}
+<div class="page-heading">
+  <div class="ph-title" role="heading" aria-level="1">Substack</div>
+  <p>I write about the economics of the climbing industry: gym pricing, market structure,
+    and why the walls keep getting bigger.</p>
+</div>
+```
+
+::: {.substack-cta}
+[Subscribe on Substack]({{< var substack >}}/subscribe){.btn-substack}
+:::
+
+<!-- To add a post: add an entry to substack-posts.yml (title, path = post URL, date, image, description). -->
+
+::: {#substack-posts}
+:::

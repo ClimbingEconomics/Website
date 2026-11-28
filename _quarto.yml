@@ -7,20 +7,21 @@ project:
 website:
   title: "Climbing Economics"
   site-url: "https://climbingeconomics.com"
-  description: "Economics consulting, impact evaluation and social value measurement — and the economics of the climbing industry."
+  description: "Economic consulting, impact evaluation and social value measurement — and the economics of the climbing industry."
   open-graph: true
   page-navigation: false
+  favicon: images/logo-web.svg
   navbar:
-    background: light
+    logo: images/logo-web-white.svg
+    logo-alt: "Climbing Economics logo"
+    background: primary
     left:
       - href: index.qmd
         text: Home
-      - href: services.qmd
-        text: Services
-      - href: writing.qmd
-        text: Writing
-      - href: about.qmd
-        text: About
+      - href: substack.qmd
+        text: Substack
+      - href: portfolio.qmd
+        text: Portfolio
       - href: contact.qmd
         text: Contact
     right:
@@ -28,11 +29,8 @@ website:
         href: mailto:edward@climbingeconomics.com
         aria-label: Email
       - icon: linkedin
-        href: https://www.linkedin.com/in/YOUR-HANDLE   # TODO
+        href: https://www.linkedin.com/in/edward-bond-a58a1078/
         aria-label: LinkedIn
-      - icon: github
-        href: https://github.com/YOUR-HANDLE            # TODO
-        aria-label: GitHub
   page-footer:
     left: "© 2026 Climbing Economics · Ed Bond"
     right: "Built with [Quarto](https://quarto.org)"

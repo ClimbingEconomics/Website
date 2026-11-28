@@ -1,0 +1,17 @@
+<div class="substack-grid list">
+<% for (const item of items) { %>
+<div class="substack-card" <%= metadataAttrs(item) %>>
+<% if (item.image) { %>
+<div class="sc-img" style="background-image:url('<%- item.image %>')"></div>
+<% } else { %>
+<div class="sc-img"><img class="sc-ph" src="images/logo-web-white.svg" alt=""></div>
+<% } %>
+<div class="sc-body">
+<% if (item.date) { %><div class="sc-date"><i class="bi bi-calendar3"></i><%= item.date %></div><% } %>
+<div class="sc-title"><a class="sc-link" href="<%- item.path %>" target="_blank" rel="noopener"><%= item.title %></a></div>
+<% if (item.description) { %><div class="sc-desc"><%= item.description %></div><% } %>
+</div>
+<div class="sc-foot">READ MORE →</div>
+</div>
+<% } %>
+</div>

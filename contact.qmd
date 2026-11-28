@@ -1,16 +1,133 @@
 ---
-title: "Contact"
+pagetitle: "Contact"
+page-layout: full
 ---
 
-The quickest way to reach me is by email: **[edward@climbingeconomics.com](mailto:edward@climbingeconomics.com)**
-
-A couple of lines on the question you're trying to answer, your timescale and the data you have is plenty to start with.
-
-<!-- Optional contact form (free via Formspree: https://formspree.io). Replace FORM_ID, then uncomment.
-<form action="https://formspree.io/f/FORM_ID" method="POST">
-  <p><input name="name" placeholder="Name" class="form-control" required></p>
-  <p><input name="email" type="email" placeholder="Email" class="form-control" required></p>
-  <p><textarea name="message" rows="5" placeholder="Message" class="form-control" required></textarea></p>
-  <button type="submit" class="btn btn-primary">Send</button>
-</form>
+<!--
+Contact form.
+- Until a Formspree form ID is set, "Send" opens the visitor's email app with the message pre-filled.
+- To send directly from the page: create a free form at https://formspree.io (sign up with
+  edward@climbingeconomics.com), copy its ID (the part after /f/), and paste it into FORMSPREE_ID below.
 -->
+
+```{=html}
+<div class="page-heading">
+  <div class="ph-title" role="heading" aria-level="1">Contact</div>
+  <p>Email me at <a href="mailto:edward@climbingeconomics.com">edward@climbingeconomics.com</a>, or use the form below.</p>
+</div>
+
+<div class="contact-card">
+  <h2 class="cc-title">Work with me</h2>
+
+  <div class="cc-tabs" role="tablist" aria-label="Enquiry type">
+    <button type="button" role="tab" class="cc-tab active" aria-selected="true" data-tab="consultancy">Consultancy</button>
+    <button type="button" role="tab" class="cc-tab" aria-selected="false" data-tab="research">Research &amp; training</button>
+  </div>
+
+  <p class="cc-intro" id="cc-intro"></p>
+
+  <form id="contact-form" novalidate>
+    <input type="hidden" name="enquiry_type" id="cc-type" value="Consultancy">
+    <div class="cc-row">
+      <input class="cc-input" name="name" id="cc-name" placeholder="Name" autocomplete="name" required>
+      <input class="cc-input" name="email" id="cc-email" type="email" placeholder="Email" autocomplete="email" required>
+    </div>
+    <textarea class="cc-input" name="message" id="cc-message" rows="5" required></textarea>
+
+    <div class="cc-extra" id="cc-extra" hidden>
+      <div class="cc-row">
+        <input class="cc-input" name="organisation" id="cc-org" placeholder="Organisation" autocomplete="organization">
+        <input class="cc-input" name="timeline" id="cc-timeline" placeholder="Timeline or deadline">
+      </div>
+    </div>
+
+    <!-- honeypot field to catch spam bots; hidden from people -->
+    <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="cc-hp" aria-hidden="true">
+
+    <div class="cc-foot">
+      <button type="button" class="cc-more" id="cc-more" aria-expanded="false">+ Add organisation details</button>
+      <button type="submit" class="cc-send">Send <i class="bi bi-arrow-right"></i></button>
+    </div>
+    <p class="cc-status" id="cc-status" role="status" aria-live="polite"></p>
+  </form>
+</div>
+
+<script>
+(function () {
+  const FORMSPREE_ID = "";              // e.g. "xyzabcd" — leave empty to use the email fallback
+  const TO = "edward@climbingeconomics.com";
+  const tabs = {
+    consultancy: {
+      label: "Consultancy",
+      intro: "Impact evaluation, social value and wellbeing analysis, policy modelling and data work for charities, public bodies and businesses.",
+      placeholder: "What question are you trying to answer, and what data do you have?"
+    },
+    research: {
+      label: "Research & training",
+      intro: "Research collaborations, workshops and teaching on applied econometrics and data visualisation.",
+      placeholder: "What is the project or event, and how could I help?"
+    }
+  };
+  const $ = id => document.getElementById(id);
+  const form = $("contact-form"), status = $("cc-status");
+
+  function setTab(key) {
+    document.querySelectorAll(".cc-tab").forEach(t => {
+      const on = t.dataset.tab === key;
+      t.classList.toggle("active", on);
+      t.setAttribute("aria-selected", on);
+    });
+    $("cc-intro").textContent = tabs[key].intro;
+    $("cc-message").placeholder = tabs[key].placeholder;
+    $("cc-type").value = tabs[key].label;
+  }
+  document.querySelectorAll(".cc-tab").forEach(t => t.addEventListener("click", () => setTab(t.dataset.tab)));
+  setTab("consultancy");
+
+  $("cc-more").addEventListener("click", e => {
+    const extra = $("cc-extra"), open = extra.hidden;
+    extra.hidden = !open;
+    e.currentTarget.setAttribute("aria-expanded", open);
+    e.currentTarget.textContent = open ? "− Hide organisation details" : "+ Add organisation details";
+  });
+
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    if (!form.checkValidity()) {
+      status.textContent = "Please add your name, a valid email and a message.";
+      status.className = "cc-status err";
+      form.reportValidity();
+      return;
+    }
+    const d = Object.fromEntries(new FormData(form));
+    if (d._gotcha) return;
+
+    if (!FORMSPREE_ID) {
+      const lines = [d.message, "", "—", "Name: " + d.name, "Email: " + d.email];
+      if (d.organisation) lines.push("Organisation: " + d.organisation);
+      if (d.timeline) lines.push("Timeline: " + d.timeline);
+      const subject = d.enquiry_type + " enquiry from " + d.name;
+      window.location.href = "mailto:" + TO + "?subject=" + encodeURIComponent(subject) +
+                             "&body=" + encodeURIComponent(lines.join("\n"));
+      status.textContent = "Your email app should open with your message ready to send.";
+      status.className = "cc-status ok";
+      return;
+    }
+
+    status.textContent = "Sending…"; status.className = "cc-status";
+    try {
+      const r = await fetch("https://formspree.io/f/" + FORMSPREE_ID, {
+        method: "POST", headers: { "Accept": "application/json" }, body: new FormData(form)
+      });
+      if (!r.ok) throw new Error();
+      form.reset(); setTab("consultancy");
+      status.textContent = "Thanks — your message has been sent. I'll be in touch soon.";
+      status.className = "cc-status ok";
+    } catch {
+      status.innerHTML = 'Sorry, that didn\'t send. Please email <a href="mailto:' + TO + '">' + TO + '</a>.';
+      status.className = "cc-status err";
+    }
+  });
+})();
+</script>
+```

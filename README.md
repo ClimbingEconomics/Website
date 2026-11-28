@@ -19,11 +19,14 @@
 - If your email is on this domain, **don't touch the MX records**.
 
 ## To-dos before going live
-- Search for `TODO` / `YOUR-` and fill in your LinkedIn, GitHub and Substack URLs.
-- Add `images/profile.jpg` (square) and uncomment it in `about.qmd`.
-- Check the services wording, especially anything that hints at client work.
-- Delete `writing/example-post.qmd`, or remove its `draft: true` line to publish it.
+- Search for `TODO` / `YOUR-` and fill in your LinkedIn, GitHub and Substack URLs. The Substack URL lives once in `_variables.yml`.
+- Replace the placeholder projects in `portfolio.qmd` with real ones.
+- Replace the placeholder posts in `substack-posts.yml` with real Substack posts.
+- Add `images/profile.jpg` (square) and uncomment it in the About section of `index.qmd`.
 
 ## Editing
-- Pages are the `.qmd` files (Markdown). Navigation lives in `_quarto.yml`. Colours and fonts are in `styles.scss`.
-- To add a post, create `writing/my-post.qmd` with `title`, `date` and `categories` front matter.
+- Pages: `index.qmd` (Home, including About and services), `substack.qmd`, `portfolio.qmd`, `contact.qmd`. Navigation lives in `_quarto.yml`.
+- Colours and fonts are at the top of `styles.scss` (beige `#fcf5ed` background, navy `#374e7e` navbar/accents).
+- Logo: `images/logo.svg` (navy, used on the page and as favicon) and `images/logo-white.svg` (navbar).
+- New Substack post: add an entry to `substack-posts.yml` (title, path = post URL, date, description).
+- Preview locally with `quarto preview`. Stop the preview before running `quarto render`, or the two can clash.

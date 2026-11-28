@@ -1,0 +1,2 @@
+# Site-wide values. Use in pages as {{< var substack >}}.
+substack: "https://edwardbond.substack.com"

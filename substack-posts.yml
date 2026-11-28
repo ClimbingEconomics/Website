@@ -1,0 +1,76 @@
+# Posts shown on the Substack page (sorted newest first automatically).
+# To add a post: copy an entry. Fields: title, path (post URL), date, image (cover image URL, optional), description.
+- title: "London’s reciprocal entry: essential economics or a nice-to-have?"
+  path: https://edwardbond.substack.com/p/londons-reciprocal-entry-essential
+  date: 2026-11-09
+  description: "Discussing the costs and benefits of free reciprocal entry."
+- title: "Does climbing make you happy?"
+  path: https://edwardbond.substack.com/p/does-climbing-make-you-happy
+  date: 2026-02-28
+  image: https://substack-post-media.s3.amazonaws.com/public/images/f3792b7f-55c6-4633-9162-a4a43878009b_666x662.png
+  description: "A bootcamp in causal inference."
+- title: "Industry Beta: Six takeaways from the 2025 ABC Conference"
+  path: https://edwardbond.substack.com/p/industry-beta-six-takeaways-from
+  date: 2025-09-25
+  image: https://substack-post-media.s3.amazonaws.com/public/images/8be24cda-fbdf-4272-90f1-18a974941de8_1080x964.png
+  description: "Private equity, plateaus, and profit."
+- title: "Ropes, routes and social returns"
+  path: https://edwardbond.substack.com/p/ropes-routes-and-social-returns
+  date: 2025-09-01
+  image: https://substack-post-media.s3.amazonaws.com/public/images/8693154b-f95a-42cb-bb80-5ae6af960a8d_1080x1080.png
+  description: "Does climbing have a case for public investment?"
+- title: "From Hangboards to Hedge Funds"
+  path: https://edwardbond.substack.com/p/from-hangboards-to-hedge-funds
+  date: 2025-04-21
+  image: https://substack-post-media.s3.amazonaws.com/public/images/62882b7a-e27d-49db-82a7-932bb5777255_1080x1080.png
+  description: "How the London climbing scene has exploded over the past decade."
+- title: "An Urban Uprising"
+  path: https://edwardbond.substack.com/p/an-urban-uprising
+  date: 2025-03-03
+  image: https://substack-post-media.s3.amazonaws.com/public/images/502272b8-0da7-40fe-8b89-38d4d751912c_1080x1080.png
+  description: "Can climbing change lives?"
+- title: "A Look at the Popularity of Various Climbing Disciplines"
+  path: https://edwardbond.substack.com/p/a-look-at-the-popularity-of-various
+  date: 2025-01-06
+  image: https://substack-post-media.s3.amazonaws.com/public/images/80a2c801-f605-430b-9ab6-46c33088cc08_1080x1080.png
+  description: "A Happy New Year from Climbing Economics!"
+- title: "2024 Mental Health Climbing Survey"
+  path: https://edwardbond.substack.com/p/2024-mental-health-climbing-survey
+  date: 2024-11-25
+  image: https://substack-post-media.s3.amazonaws.com/public/images/9b5f4db9-38ff-4dd7-9da0-e4d1b7ce7344_2000x1414.png
+  description: "Meri Lahti Wellness and Climbing Economics."
+- title: "The Covid Comeback: Which Sports Have Recovered Their Momentum?"
+  path: https://edwardbond.substack.com/p/the-covid-comeback-which-sports-have
+  date: 2024-11-11
+  image: https://substack-post-media.s3.amazonaws.com/public/images/827f39f7-0654-42cf-b2b3-806c1ac041a7_1080x1080.png
+  description: "And how does the growth of climbing stack up against other sports in England?"
+- title: "Past the Crux? Exploring the Growth of Climbing in England"
+  path: https://edwardbond.substack.com/p/past-the-crux-exploring-the-growth
+  date: 2024-10-25
+  image: https://substack-post-media.s3.amazonaws.com/public/images/7856d9d6-6970-4b16-b3b2-de6f4a78f794_1080x1080.png
+  description: "Using (some) econometrics to understand the growth in climbing in England."
+- title: "Part 1: (Artificially) Intelligent Route Setting"
+  path: https://edwardbond.substack.com/p/part-1-artificially-intelligent-route
+  date: 2024-10-08
+  image: https://substack-post-media.s3.amazonaws.com/public/images/1abd6a8b-a85a-4061-82fa-fdd4fb2e3583_1024x1024.webp
+  description: "How artificial intelligence and other technologies are playing a role in the development of climbing gyms."
+- title: "Visualizing participation at the ABC Conference"
+  path: https://edwardbond.substack.com/p/abc-conference-visualizing-the-relative
+  date: 2024-09-27
+  image: https://substack-post-media.s3.amazonaws.com/public/images/1a78858b-05c3-4ff3-b010-c84a32bad067_1080x1080.png
+  description: "The industry players shaping the indoor climbing scene."
+- title: "Autobelay Parks: Cultivating the Next Generation of Climbers"
+  path: https://edwardbond.substack.com/p/autobelay-parks-cultivating-the-next
+  date: 2024-09-17
+  image: https://substack-post-media.s3.amazonaws.com/public/images/e853f9cd-c4e5-47ac-ae65-173d287cdf49_848x844.png
+  description: "How a Kiwi company has propelled Fun-Climbing to the foreground."
+- title: "Premium Facilities, Premium Prices?"
+  path: https://edwardbond.substack.com/p/premium-facilities-premium-prices
+  date: 2024-09-09
+  image: https://substack-post-media.s3.amazonaws.com/public/images/46d4af88-8026-4088-83c8-105a9924e640_1080x1080.png
+  description: "The segmentation of the indoor climbing market."
+- title: "Scaling the Market: Which Route Will the Indoor Climbing Industry Take?"
+  path: https://edwardbond.substack.com/p/scaling-the-market-which-route-will
+  date: 2024-09-02
+  image: https://substack-post-media.s3.amazonaws.com/public/images/fc0e1928-98dd-415d-8ffb-45465f58657f_1080x1080.png
+  description: "Indoor climbing is on the rise."

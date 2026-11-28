@@ -1,46 +1,56 @@
 ---
-title: ""
+pagetitle: "Climbing Economics"
 page-layout: full
 ---
 
-::: {.hero}
-# Rigorous economics for decisions that matter
+```{=html}
+<section class="hero-wrap column-screen">
+  <div class="hero-panel">
+    <p class="mono-label">Research · Impact evaluation · Social value</p>
+    <h1>Economics for decisions that <span class="code-chip">matter</span></h1>
+    <p class="hero-lead"><strong>Ed Bond</strong>. With 8+ years of experience in anti-trust, research and
+      social value, I help organisations turn their data into insights and evidence.</p>
+    <div class="hero-btns">
+      <a class="primary" href="portfolio.html">Portfolio &amp; CV</a>
+      <a href="substack.html">Substack</a>
+      <a href="contact.html">Get in touch</a>
+    </div>
+  </div>
+</section>
 
-[Climbing Economics is the consultancy of Ed Bond, an applied economist. I help charities, public bodies and businesses measure what their work achieves, model the effects of policy, and turn messy data into evidence people can act on.]{.lead}
+<div class="home-stack column-page">
+<div class="role-cards">
+  <div class="role-card">
+    <div>
+      <p class="mono-label">Current</p>
+      <div class="role-title">Economist</div>
+      <div class="role-sub">Climbing Economics</div>
+    </div>
+    <div class="role-badge"><img src="images/logo-web.svg" alt="Climbing Economics logo"></div>
+  </div>
+  <div class="role-card">
+    <div>
+      <p class="mono-label">Current</p>
+      <div class="role-title">Climbing Instructor</div>
+      <div class="role-sub">CWDI</div>
+    </div>
+  </div>
+  <div class="role-card">
+    <div>
+      <p class="mono-label">Experience</p>
+      <div class="role-title">Institute for Fiscal Studies / Compass Lexecon</div>
+    </div>
+  </div>
+</div>
 
-::: {.btn-row}
-[Services](services.qmd){.btn .btn-primary} [Get in touch](contact.qmd){.btn .btn-outline-primary}
-:::
-:::
+<div class="home-note">
+  I also write about the economics of the climbing industry, covering gym pricing, market structure,
+  and why we should all be climbing. <a href="substack.html">Read on Substack →</a>
+</div>
 
-## What I do
-
-::: {.card-grid}
-::: {}
-### Impact evaluation
-Quasi-experimental designs (matched difference-in-differences, fixed effects, panel methods) to estimate what a programme actually changed.
-:::
-
-::: {}
-### Social value & wellbeing
-Social value measurement using the WELLBY framework, from primary survey data or national datasets, with Green Book–consistent valuation.
-:::
-
-::: {}
-### Policy & economic modelling
-Forecasting and policy modelling, from higher-education fee scenarios to demand and population models for service planning.
-:::
-
-::: {}
-### Surveys & data
-End-to-end survey design and build (Qualtrics, Alchemer), including experiments, custom JavaScript/Lua logic and clean analysis-ready outputs.
-:::
-:::
-
-::: {.band}
-**Previously** at Compass Lexecon and the Institute for Fiscal Studies. I work in Stata and R, and with research teams at universities and international organisations.
-:::
-
-## Climbing Economics on Substack
-
-I also write about the economics of the climbing industry, covering gym pricing, market structure, and why the walls keep getting bigger. [Read and subscribe →](writing.qmd)
+<div class="home-climb">
+  <img class="home-photo" src="images/climbing-web.webp" alt="Bouldering at an indoor climbing wall" loading="lazy" width="900" height="1350">
+  <p class="home-climb-text">When I'm not analysing data, you can normally find me in the climbing gym.</p>
+</div>
+</div>
+```
