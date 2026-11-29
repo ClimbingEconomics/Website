@@ -8,7 +8,7 @@ page-layout: full
   <div class="hero-panel">
     <p class="mono-label">Research · Impact evaluation · Social value</p>
     <h1>Economics for decisions that <span class="code-chip">matter</span></h1>
-    <p class="hero-lead"><strong>Ed Bond</strong>. With 8+ years of experience in anti-trust, research and
+    <p class="hero-lead"><strong>Ed Bond</strong>. With 8+ years of experience in antitrust, research and
       social value, I help organisations turn their data into insights and evidence.</p>
     <div class="hero-btns">
       <a class="primary" href="portfolio.html">Portfolio &amp; CV</a>
