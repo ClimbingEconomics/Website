@@ -16,7 +16,7 @@ listing:
 <div class="page-heading">
   <div class="ph-title" role="heading" aria-level="1">Substack</div>
   <p>I write about the economics of the climbing industry: gym pricing, market structure,
-    and why the walls keep getting bigger.</p>
+    and why we should all be climbing.</p>
 </div>
 ```
 
