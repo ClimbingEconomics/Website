@@ -17,7 +17,7 @@ Contact form.
 </div>
 
 <div class="contact-card">
-  <h2 class="cc-title">Work with me</h2>
+  <div class="cc-title" role="heading" aria-level="2">Work with me</div>
 
   <div class="cc-tabs" role="tablist" aria-label="Enquiry type">
     <button type="button" role="tab" class="cc-tab active" aria-selected="true" data-tab="consultancy">Consultancy</button>
