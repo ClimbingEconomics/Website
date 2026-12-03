@@ -3,7 +3,7 @@ project:
   output-dir: _site
   resources:
     - CNAME
-    - climbing-prices/*
+    - uk-gym-analysis/*
 
 website:
   title: "Climbing Economics"
@@ -23,6 +23,8 @@ website:
         text: Substack
       - href: portfolio.qmd
         text: Portfolio
+      - href: uk-gym-analysis/index.html
+        text: UK gym analysis
       - href: contact.qmd
         text: Contact
     right:
