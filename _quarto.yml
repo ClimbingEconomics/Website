@@ -3,6 +3,7 @@ project:
   output-dir: _site
   resources:
     - CNAME
+    - climbing-prices/*
 
 website:
   title: "Climbing Economics"

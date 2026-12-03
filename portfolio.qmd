@@ -188,6 +188,17 @@ To use a picture instead of an icon, replace the <i ...> inside .pr-media with <
     </div>
   </article>
   <article class="proj-row" data-cat="research">
+    <div class="pr-media"><i class="bi bi-geo-alt"></i></div>
+    <div class="pr-body">
+      <div class="pr-head">
+        <div class="pr-title">What It Costs to Climb Indoors in the UK</div>
+        <a class="pr-arrow" href="climbing-prices/" aria-label="Open What It Costs to Climb Indoors in the UK"><i class="bi bi-arrow-up-right"></i></a>
+      </div>
+      <span class="tag tag-research">Data story</span>
+      <p class="pr-desc">Prices at UK climbing gyms, by region and by who runs them.</p>
+    </div>
+  </article>
+  <article class="proj-row" data-cat="research">
     <div class="pr-media"><i class="bi bi-journal-text"></i></div>
     <div class="pr-body">
       <div class="pr-head">
